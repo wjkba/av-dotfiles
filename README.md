@@ -27,7 +27,6 @@ laptop by accident changes nothing. It replaces only the skills it installed its
 | --- | --- |
 | `autopilot` | long unattended task in a verified loop, report at the end |
 | `merge-ready` | pre-merge verdict for a branch or PR |
-| `slack-update` | Polish Slack message about finished work |
 | `lean-tests` | few, meaningful tests |
 | `simplify` | behavior-preserving cleanup |
 | `claudy-comment-detector` | comments that only make sense to the agent |

@@ -71,5 +71,4 @@ inside a run.
 
 ## Reporting
 
-The user decides on PRs, merges, Linear and Slack. End with the report; if
-they then ask for a Slack update, use the `slack-update` skill.
+The user decides on PRs, merges, Linear and Slack. End with the report.
